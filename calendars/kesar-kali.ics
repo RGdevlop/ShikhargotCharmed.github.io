@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Charu and Shikhar//Wedding Invitation//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:kesar-kali-2027@charu-shikhar
+DTSTAMP:20261115T000000Z
+DTSTART:20270131T043000Z
+SUMMARY:Kesar & Kali – Charu & Shikhar
+LOCATION:Ramada Plaza – Vijaypur\, Jammu
+DESCRIPTION:Wedding festivities for Charu & Shikhar. Dress code: Pastel Bl
+ oom.
+END:VEVENT
+END:VCALENDAR

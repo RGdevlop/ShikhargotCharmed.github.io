@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Charu and Shikhar//Wedding Invitation//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:ring-rose-2027@charu-shikhar
+DTSTAMP:20261115T000000Z
+DTSTART:20270130T133000Z
+SUMMARY:Rings & Rosé – Charu & Shikhar
+LOCATION:Grand KP\, Jammu
+DESCRIPTION:Wedding festivities for Charu & Shikhar. Dress code: Jewels & 
+ Metals.
+END:VEVENT
+END:VCALENDAR
