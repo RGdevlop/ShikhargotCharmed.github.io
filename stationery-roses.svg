@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 380">
+  <defs>
+    <linearGradient id="rose" x2=".82" y2="1">
+      <stop stop-color="#c68388"/><stop offset=".46" stop-color="#a55367"/><stop offset="1" stop-color="#653447"/>
+    </linearGradient>
+    <linearGradient id="blush" x2=".72" y2="1">
+      <stop stop-color="#f9e2d4"/><stop offset="1" stop-color="#ce9690"/>
+    </linearGradient>
+    <linearGradient id="leaf" x2="1" y2=".7">
+      <stop stop-color="#909984"/><stop offset="1" stop-color="#59695a"/>
+    </linearGradient>
+    <g id="sprig">
+      <path d="M0 0Q13-52 7-106" fill="none" stroke="#7b846b" stroke-width="1.6"/>
+      <g fill="url(#leaf)" stroke="#5c6c5a" stroke-width=".6">
+        <path d="M6-25Q-19-25-31-51Q-8-50 6-25Z"/>
+        <path d="M10-40Q11-62 36-73Q31-47 10-40Z"/>
+        <path d="M10-58Q-13-62-20-86Q0-83 10-58Z"/>
+        <path d="M10-76Q12-94 30-104Q29-85 10-76Z"/>
+        <path d="M8-94Q-5-109 4-129Q16-114 8-94Z"/>
+      </g>
+      <path d="M5-26-21-44M12-42l18-23M9-60-14-80M11-77l14-20M8-96l-3-25" fill="none" stroke="#e0d6b4" stroke-opacity=".58" stroke-width=".8"/>
+    </g>
+    <g id="bloom" stroke="#623344" stroke-width="1.1" stroke-linejoin="round">
+      <path d="M-53 12C-68-3-60-27-43-33C-36-53-15-59 3-52C18-60 42-47 47-32C64-26 67-8 57 8C67 27 49 43 32 44C19 58-3 59-16 49C-39 54-58 37-53 12Z"/>
+      <path d="M-48-19C-31-30-15-19-11-5C-24 0-40 0-52 13C-60 3-55-12-48-19Z"/>
+      <path d="M-42-32C-26-49 1-49 15-33C9-21-8-17-18-14C-25-27-35-28-42-32Z"/>
+      <path d="M14-36C33-47 53-29 54-10C42-1 26 1 12-6C16-17 19-26 14-36Z"/>
+      <path d="M54-7C64 5 53 28 37 31C23 28 21 21 15 13C32 13 44 5 54-7Z"/>
+      <path d="M-47 14C-34 4-22 5-11 12C-11 25 3 36 21 40C-1 55-34 45-45 30C-49 25-50 20-47 14Z"/>
+      <path d="M-23-13C-14-28 8-30 25-18C27-1 10 10-4 9C-14 7-23-1-23-13Z"/>
+      <path d="M-12-12C-4-20 11-19 16-9C13 0 4 3-6-1C-1-8 6-10 10-8" fill="none"/>
+      <path d="M-11 12C-4 5 10 3 19 9C22 22 34 29 46 29C30 47-6 44-11 12Z"/>
+      <g fill="none" stroke="#f7d5c0" stroke-opacity=".46" stroke-width=".85">
+        <path d="M-45-19Q-28-25-18-12M-32-34Q-16-42 2-37M29-32Q46-30 50-17M-38 18Q-32 34-13 39M2 15Q9 31 24 34M-13-13Q-5-23 8-20"/>
+      </g>
+    </g>
+    <g id="bud" fill="#dfb5a6" stroke="#9d6d66" stroke-width="1">
+      <path d="M0 0C-12-3-13-15-6-24C4-24 12-14 8-7Q6-2 0 0Z"/>
+      <path d="M-6-24Q6-17 3-8M-9-14Q-7-6 2-4" fill="none"/>
+    </g>
+  </defs>
+  <g fill="none" stroke="#a17d55" stroke-width="1.4" stroke-linecap="round">
+    <path d="M8 10C77 55 138 83 202 89Q293 94 354 153M28 18Q89 126 69 214Q60 273 101 322M80 43Q167 24 245 46M74 101Q114 162 181 179M184 90Q230 124 242 198"/>
+    <path d="M61 174Q37 200 36 249M239 47Q273 31 304 37M289 112Q327 106 361 128M106 238Q125 267 158 275"/>
+  </g>
+  <g fill="none" stroke="#788367" stroke-width="1.4" stroke-linecap="round">
+    <path d="M173 75C225 43 273 61 312 34S373 18 388 36Q393 45 384 46Q378 46 380 41"/>
+    <path d="M61 164C41 205 34 245 50 266Q62 284 54 300Q49 308 43 304Q38 301 43 297"/>
+    <path d="M271 53Q282 75 303 71Q312 69 306 64" stroke-width=".9"/>
+  </g>
+  <g fill="url(#leaf)" stroke="#5c6c5a" stroke-width=".65">
+    <use href="#leaf" transform="translate(242 56) rotate(-43) scale(.65)"/>
+    <use href="#leaf" transform="translate(280 48) rotate(46) scale(.73)"/>
+    <use href="#leaf" transform="translate(308 37) rotate(-53) scale(.69)"/>
+    <use href="#leaf" transform="translate(345 22) rotate(55) scale(.59)"/>
+    <use href="#leaf" transform="translate(41 223) rotate(143) scale(.61)"/>
+    <use href="#leaf" transform="translate(42 251) rotate(58) scale(.67)"/>
+    <use href="#leaf" transform="translate(56 286) rotate(162) scale(.45)"/>
+  </g>
+  <use href="#sprig" transform="translate(145 78) rotate(79) scale(1.1)"/>
+  <use href="#sprig" transform="translate(87 117) rotate(159) scale(1.05)"/>
+  <use href="#sprig" transform="translate(225 99) rotate(117) scale(.93)"/>
+  <use href="#sprig" transform="translate(60 105) rotate(-62) scale(.75)"/>
+  <use href="#sprig" transform="translate(73 212) rotate(195) scale(.6)"/>
+  <use href="#bloom" fill="url(#blush)" transform="translate(186 77) rotate(22) scale(.73)"/>
+  <use href="#bloom" fill="url(#rose)" transform="translate(90 93) rotate(-17)"/>
+  <use href="#bloom" fill="url(#blush)" transform="translate(62 179) rotate(-24) scale(.57)"/>
+  <use href="#bloom" fill="url(#blush)" transform="translate(257 53) rotate(-14) scale(.46)"/>
+  <use href="#bloom" fill="url(#rose)" transform="translate(133 254) rotate(15) scale(.38)"/>
+  <use href="#bloom" fill="url(#blush)" transform="translate(319 127) rotate(32) scale(.35)"/>
+  <use href="#bud" transform="translate(301 37) rotate(60)"/>
+  <use href="#bud" transform="translate(242 195) rotate(144)"/>
+  <use href="#bud" transform="translate(100 320) rotate(152) scale(.7)"/>
+  <use href="#bud" transform="translate(355 152) rotate(104) scale(.85)"/>
+  <g fill="#b68c56" opacity=".7">
+    <circle cx="288" cy="76" r="2"/><circle cx="130" cy="204" r="2"/><circle cx="209" cy="145" r="1.7"/>
+    <circle cx="113" cy="296" r="1.4"/><circle cx="336" cy="172" r="1.5"/>
+  </g>
+</svg>
